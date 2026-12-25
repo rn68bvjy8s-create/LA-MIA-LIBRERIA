@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sample-1",
+    "title": "Il nome della rosa",
+    "author": "Umberto Eco",
+    "genre": "Storico",
+    "rating": 5,
+    "readDate": "2026-02-14",
+    "cover": "",
+    "notes": "Un capolavoro assoluto. L'atmosfera dell'abbazia benedettina, le dispute teologiche e il labirinto della biblioteca sono indimenticabili. Guglielmo da Baskerville è un personaggio straordinario."
+  },
+  {
+    "id": "sample-2",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "Fantascienza",
+    "rating": 5,
+    "readDate": "2026-05-03",
+    "cover": "",
+    "notes": "World-building monumentale su Arrakis. Ecologia, politica e misticismo si intrecciano in una saga che ha definito la fantascienza moderna."
+  },
+  {
+    "id": "sample-3",
+    "title": "L'ombra del vento",
+    "author": "Carlos Ruiz Zafón",
+    "genre": "Romanzo",
+    "rating": 5,
+    "readDate": "2026-08-21",
+    "cover": "",
+    "notes": "Una lettera d'amore ai libri e alla Barcellona gotica. Il Cimitero dei Libri Dimenticati resta impresso nella memoria."
+  },
+  {
+    "id": "sample-4",
+    "title": "Sapiens. Da animali a dèi",
+    "author": "Yuval Noah Harari",
+    "genre": "Saggistica",
+    "rating": 4,
+    "readDate": "2026-10-12",
+    "cover": "",
+    "notes": "Lettura illuminante sull'evoluzione cognitiva, agricola e scientifica dell'umanità. Spunti brillanti sulla forza delle narrazioni condivise."
+  }
+]
